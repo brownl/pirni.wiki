@@ -19,7 +19,7 @@ analyzer that supports pcap) to analyze the traffic.
 
 ### Usage:[](#Usage:)
 
-``` {.prettyprint}
+```bash
 pirni [Options] -s <source_ip> -o <logfile>
 ```
 
@@ -44,7 +44,7 @@ supplied, all packets will be captured.
 **-o:** Specifies the dumpfile where all the collected packets end up.
 This is a pcap dump format, that most traffic analyzers can handle.
 
-``` {.prettyprint}
+```bash
 EXAMPLES:
         pirni -s 192.168.0.1 -o log.pcap
         pirni -s 192.168.0.1 -d 192.168.0.128 -f "tcp dst port 80" -o log.pcap
